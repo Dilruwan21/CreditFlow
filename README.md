@@ -6,7 +6,7 @@
 
 A modern, responsive dashboard built to streamline and visualize the loan origination pipeline. LoanPulse provides financial professionals with AI-powered insights and real-time management tools for borrower applications.
 
-![Dashboard Preview](https://via.placeholder.com/800x400/3B82F6/FFFFFF?text=LoanPulse+Dashboard+Preview) <!-- Replace with actual screenshot -->
+
 
 ## ✨ Features
 
